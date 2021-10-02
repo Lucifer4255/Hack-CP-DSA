@@ -20,6 +20,7 @@
 # total number of operations needed to be performed are 5 that is equal to the legth of the arr 
 
 
+import utils.session
 def DCTrees(arr):
     arr = list(set(arr))
     if arr.count(0) != 0:
